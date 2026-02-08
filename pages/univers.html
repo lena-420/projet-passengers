@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Ligne pour le responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Les balises meta pour le site -->
+  <meta name="keywords" content="MM01 Site Film Passengers Léna Mangeot P24">
+  <meta name="description" lang="fr" content="Site Web du film 'Passengers'">
+  <meta name="author" content="Léna MANGEOT">
+  <title>Univers</title>
+  <!-- Ligne pour lier la feuille de style -->
+  <link rel="stylesheet" href="../style/style.css">
+  <!-- Favicon -->
+  <link rel="icon" href="../img/favicon.jpg">
+  <!-- Icon menu burger -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <!-- CSS pour le Carousel -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+  <style>
+    .container_background {
+      padding: 2%;
+    }
+  </style>
+</head>
+
+<body>
+  <!------------------- HEADER (avec titre Passengers qui ramène à l'accueil) ------------------->
+  <header>
+    <section>
+      <div class="container_title"><a href="../index.html">
+          P&nbsp;&thinsp;A&nbsp;&thinsp;S&nbsp;&thinsp;S&nbsp;&thinsp;E&nbsp;&thinsp;N&nbsp;&thinsp;G&nbsp;&thinsp;E&nbsp;&thinsp;R&nbsp;&thinsp;S
+        </a></div>
+      <!--le java script qui permet d'ajouter une nouvelle classe aux éléments en responsive-->
+      <div class="container_icon"><a href="javascript:void(0);" class="icon"
+          onclick="myFunction()">&nbsp;&nbsp;&#9776;</a></div>
+    </section>
+  </header>
+  <!------------------- FIN HEADER ------------------->
+
+
+  <!-- Fonction javascript pour changer les classes en responsive-->
+  <script>
+    /* Toggle between adding and removing the "responsive" class to topnav when the user clicks on the icon */
+    function myFunction() {
+      var x = document.getElementById("myTopnav");
+      if (x.className === "topnav") {
+        x.className += " responsive";
+      } else {
+        x.className = "topnav";
+      }
+    }
+  </script>
+
+  <!------------------- NAVIGATION ------------------->
+  <nav>
+    <!--on donne une classe à la div qui contient toute notre nav-->
+    <div class="topnav" id="myTopnav">
+      <!--ce qui s'affiche-->
+      <div class="dropdown">
+        <button class="dropbtn">FILM<i class="fa fa-caret-down"></i></button>
+        <!--ce qui apparait quand on passe sur le bouton-->
+        <div class="dropdown-content">
+          <a href="resume.html">RéSUMé</a>
+          <a href="extraits.html">TRAILER ET EXTRAITS</a>
+          <a href="univers.html">UNIVERS</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropbtn">DISTRIBUTION<i class="fa fa-caret-down"></i></button>
+        <div class="dropdown-content">
+          <a href="perso.html">PERSONNAGES</a>
+          <a href="acteurs.html">ACTEURS</a>
+        </div>
+      </div>
+      <a href="critique.html" class="dropdown dropbtn">CRITIQUE</a>
+      <a href="quiz.html" class="dropdown dropbtn">QUIZ</a>
+      <div class="dropdown">
+        <button class="dropbtn">A PROPOS<i class="fa fa-caret-down"></i></button>
+        <div class="dropdown-content">
+          <a href="contact.html">CONTACT</a>
+          <a href="credits.html">CRéDITS</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!------------------- FIN NAVIGATION ------------------->
+
+
+  <!------------------- CONTENU ------------------->
+  <section class="container_background">
+    <div class="titre">Univers</div>
+    <div id="carrousel">
+      <div class="container">
+        <div class="title col-md-12 text-center"><br></div>
+        <div class="col-md-12">
+          <div class="owl-carousel owl-theme">
+            <div class="item"><img src="../img/diapo1.jpg" alt="Image 1"></div>
+            <div class="item"><img src="../img/diapo2.jpg" alt="Image 2"></div>
+            <div class="item"><img src="../img/diapo3.jpg" alt="Image 3"></div>
+            <div class="item"><img src="../img/diapo4.jpg" alt="Image 4"></div>
+            <div class="item"><img src="../img/diapo5.jpg" alt="Image 5"></div>
+            <div class="item"><img src="../img/diapo6.jpg" alt="Image 6"></div>
+          </div>
+        </div>
+        <div class="text-center">
+          <button id="play-carousel" type="button" class="btn btn-dark">Play</button>
+          <div class="status"></div>
+        </div>
+      </div>
+    </div>
+    <!-- jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <!-- Font Awesome for Arrows -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script>
+      $(document).ready(function () {
+        $('.owl-carousel').owlCarousel({
+          center: true,
+          loop: true,
+          nav: true,
+          items: 5,
+          navText: ['<i class="fas fa-chevron-left"></i>', '<i class="fas fa-chevron-right"></i>'],
+          responsive: {
+            0: {
+              items: 2,
+            },
+            768: {
+              items: 3,
+            }
+          },
+          onInitialized: coverFlowEfx,
+          onTranslate: coverFlowEfx,
+        });
+
+        function coverFlowEfx(e) {
+          if ($('.owl-dots')) {
+            $('.owl-dots').remove();
+          }
+          let idx = e.item.index;
+          $('.owl-item.big').removeClass('big');
+          $('.owl-item.medium').removeClass('medium');
+          $('.owl-item.mdright').removeClass('mdright');
+          $('.owl-item.mdleft').removeClass('mdleft');
+          $('.owl-item').eq(idx - 1).addClass('medium mdleft');
+          $('.owl-item').eq(idx).addClass('big');
+          $('.owl-item').eq(idx + 1).addClass('medium mdright');
+        }
+
+        let click = false;
+
+        $('#play-carousel').click(function (evt) {
+          click = !click;
+          if (click) {
+            $('.status').html('Autoplay: ON');
+            $('.owl-carousel').trigger('play.owl.autoplay', [4000, 800]);
+            $(this).html("Stop");
+          } else {
+            $('.owl-carousel').trigger('stop.owl.autoplay');
+            $(this).html("Play");
+            $('.status').html('Autoplay: OFF');
+          }
+        });
+      });
+    </script>
+
+    <div class="titre">Soundtrack</div><br>
+    <div class="soundtrack">
+      <iframe style="border-radius:12px"
+        src="https://open.spotify.com/embed/playlist/6yVRw0vCxZTSN681WUEDjV?utm_source=generator&theme=0" width="100%"
+        height="352" frameBorder="0" allowfullscreen=""
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+  </section>
+  <!-------------- FIN CONTENU ---------------->
+
+
+  <!------------------- FOOTER ------------------->
+  <footer>
+    <p><a href="mailto:lena.mangeot@utt.fr">LENA MANGEOT</a> © 2024</p>
+  </footer>
+  <!---------------- FIN FOOTER ---------------->
+</body>
+
+</html>

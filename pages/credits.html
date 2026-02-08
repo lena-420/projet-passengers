@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Ligne pour le responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Les balises meta pour le site -->
+  <meta name="keywords" content="MM01 Site Film Passengers Léna Mangeot P24">
+  <meta name="description" lang="fr" content="Site Web du film 'Passengers'">
+  <meta name="author" content="Léna MANGEOT">
+  <title>Crédits</title>
+  <!-- Ligne pour lier la feuille de style -->
+  <link rel="stylesheet" href="../style/style.css">
+  <!-- Favicon -->
+  <link rel="icon" href="../img/favicon.jpg">
+  <!-- Icon menu burger -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+
+<body>
+  <!------------------- HEADER (avec titre Passengers qui ramène à l'accueil) ------------------->
+  <header>
+    <section>
+      <div class="container_title"><a href="../index.html">
+          P&nbsp;&thinsp;A&nbsp;&thinsp;S&nbsp;&thinsp;S&nbsp;&thinsp;E&nbsp;&thinsp;N&nbsp;&thinsp;G&nbsp;&thinsp;E&nbsp;&thinsp;R&nbsp;&thinsp;S
+        </a></div>
+      <!--le java script qui permet d'ajouter une nouvelle classe aux éléments en responsive-->
+      <div class="container_icon"><a href="javascript:void(0);" class="icon"
+          onclick="myFunction()">&nbsp;&nbsp;&#9776;</a></div>
+    </section>
+  </header>
+  <!------------------- FIN HEADER ------------------->
+
+
+  <!-- Fonction javascript pour changer les classes en responsive-->
+  <script>
+    /* Toggle between adding and removing the "responsive" class to topnav when the user clicks on the icon */
+    function myFunction() {
+      var x = document.getElementById("myTopnav");
+      if (x.className === "topnav") {
+        x.className += " responsive";
+      } else {
+        x.className = "topnav";
+      }
+    }
+  </script>
+
+
+  <!------------------- NAVIGATION ------------------->
+  <nav>
+    <!--on donne une classe à la div qui contient toute notre nav-->
+    <div class="topnav" id="myTopnav">
+      <!--ce qui s'affiche-->
+      <div class="dropdown">
+        <button class="dropbtn">FILM<i class="fa fa-caret-down"></i></button>
+        <!--ce qui apparait quand on passe sur le bouton-->
+        <div class="dropdown-content">
+          <a href="resume.html">RéSUMé</a>
+          <a href="extraits.html">TRAILER ET EXTRAITS</a>
+          <a href="univers.html">UNIVERS</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropbtn">DISTRIBUTION<i class="fa fa-caret-down"></i></button>
+        <div class="dropdown-content">
+          <a href="perso.html">PERSONNAGES</a>
+          <a href="acteurs.html">ACTEURS</a>
+        </div>
+      </div>
+      <a href="critique.html" class="dropdown dropbtn">CRITIQUE</a>
+      <a href="quiz.html" class="dropdown dropbtn">QUIZ</a>
+      <div class="dropdown">
+        <button class="dropbtn">A PROPOS<i class="fa fa-caret-down"></i></button>
+        <div class="dropdown-content">
+          <a href="contact.html">CONTACT</a>
+          <a href="credits.html">CRéDITS</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!------------------- FIN NAVIGATION ------------------->
+
+  <br>
+
+  <!------------------- CONTENU ------------------->
+
+  <div class="container_background">
+    <div class="container_moe">
+      <img src="../img/lena.jpg" alt="Photo Chef de projet - Léna">
+      <br><br>
+      <strong>Chef de projet / Développeur</strong><br>
+      Léna MANGEOT
+      <br><br><br>
+    </div>
+
+    <div class="container_moa">
+      <img src="../img/sibylle.jpg" alt="Photo Cliente - Sibylle">
+      <br><br>
+      <strong>Cliente</strong><br>
+      Sibylle FEDACOU
+      <br><br><br>
+    </div>
+
+    <hr>
+    <br><br>
+    <div class="source">
+      <div class="titre">Sources</div>
+      <br>
+      <p style="text-align: center;">www.allocine.fr <br>
+        fr.wikipedia.org <br>
+        heros.fandom.com <br>
+        www.g33kmania</p>
+    </div>
+  </div>
+
+  <!---------------- FIN CONTENU ---------------->
+
+
+  <!------------------- FOOTER ------------------->
+  <footer>
+    <p><a href="mailto:lena.mangeot@utt.fr">LENA MANGEOT</a> © 2024</p>
+  </footer>
+  <!---------------- FIN FOOTER ---------------->
+
+
+</body>
+
+</html>

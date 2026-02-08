@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Ligne pour le responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Les balises meta pour le site -->
+    <meta name="keywords" content="MM01 Site Film Passengers Léna Mangeot P24">
+    <meta name="description" lang="fr" content="Site Web du film 'Passengers'">
+    <meta name="author" content="Léna MANGEOT">
+    <title>Quiz</title>
+    <!-- Ligne pour lier la feuille de style -->
+    <link rel="stylesheet" href="../style/style_quiz.css">
+    <!-- Favicon -->
+    <link rel="icon" href="../img/favicon.jpg">
+    <!-- FontAweome CDN Lien pour les icones-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <script src="https://kit.fontawesome.com/2ebc061b8c.js" crossorigin="anonymous"></script>
+    <!-- Background 
+  <link href='https://fonts.googleapis.com/css?family=Lato:300,400,700' rel='stylesheet' type='text/css'>-->
+    <!-- Icon menu burger -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <!-- Bouton qui permet de quitter le quiz en renvoyant l'utilisateur à l'accueil -->
+    <a href="../index.html" id="bouton_accueil">
+        <p><i class="fa-solid fa-arrow-left"></i> Retour</p>
+    </a>
+    <!-- Bouton pour commencer le quiz -->
+    <div class="start_btn"><button>Commencer</button></div>
+
+    <!-- Boite Quiz-->
+    <div class="quiz_box">
+        <header>
+            <div class="title">QUIZ PASSENGERS</div>
+        </header>
+        <section>
+            <div class="que_text"></div>
+            <div class="option_list"></div>
+        </section>
+
+        <!-- footer de la boite Quiz -->
+        <footer>
+            <div class="total_que"></div>
+            <button class="next_btn">Question suivante</button>
+        </footer>
+    </div>
+
+    <!--Boite de résultats -->
+    <div class="result_box">
+        <div class="icon">
+            <i>🎉</i>
+        </div>
+        <div class="complete_text">Tu as fini le Quiz !</div>
+        <div class="score_text">
+            <!-- Here I've inserted Score Result from JavaScript -->
+        </div>
+        <div class="buttons">
+            <button class="restart">Rejouer</button>
+            <button class="quit">Quitter</button>
+        </div>
+    </div>
+
+    <script src="../js/questions.js"></script>
+    <script src="../js/script.js"></script>
+
+    <!------------------- FOOTER ------------------->
+    <div class="footer">
+        <p><a href="mailto:lena.mangeot@utt.fr">LENA MANGEOT</a> © 2024</p>
+    </div>
+    <!---------------- FIN FOOTER ---------------->
+
+</body>
+
+</html>

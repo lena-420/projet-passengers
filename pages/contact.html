@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Ligne pour le responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Les balises meta pour le site -->
+  <meta name="keywords" content="MM01 Site Film Passengers Léna Mangeot P24">
+  <meta name="description" lang="fr" content="Site Web du film 'Passengers'">
+  <meta name="author" content="Léna MANGEOT">
+  <title>Contact</title>
+  <!-- Ligne pour lier la feuille de style -->
+  <link rel="stylesheet" href="../style/style.css">
+  <!-- Favicon -->
+  <link rel="icon" href="../img/favicon.jpg">
+  <!-- Icon menu burger -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+
+<body>
+  <!------------------- HEADER (avec titre Passengers qui ramène à l'accueil) ------------------->
+  <header>
+    <section>
+      <div class="container_title"><a href="../index.html">
+          P&nbsp;&thinsp;A&nbsp;&thinsp;S&nbsp;&thinsp;S&nbsp;&thinsp;E&nbsp;&thinsp;N&nbsp;&thinsp;G&nbsp;&thinsp;E&nbsp;&thinsp;R&nbsp;&thinsp;S
+        </a></div>
+      <!--le java script qui permet d'ajouter une nouvelle classe aux éléments en responsive-->
+      <div class="container_icon"><a href="javascript:void(0);" class="icon"
+          onclick="myFunction()">&nbsp;&nbsp;&#9776;</a></div>
+    </section>
+  </header>
+  <!------------------- FIN HEADER ------------------->
+
+
+  <!-- Fonction javascript pour changer les classes en responsive-->
+  <script>
+    /* Toggle between adding and removing the "responsive" class to topnav when the user clicks on the icon */
+    function myFunction() {
+      var x = document.getElementById("myTopnav");
+      if (x.className === "topnav") {
+        x.className += " responsive";
+      } else {
+        x.className = "topnav";
+      }
+    }
+  </script>
+
+
+  <!------------------- NAVIGATION ------------------->
+  <nav>
+    <!--on donne une classe à la div qui contient toute notre nav-->
+    <div class="topnav" id="myTopnav">
+      <!--ce qui s'affiche-->
+      <div class="dropdown">
+        <button class="dropbtn">FILM<i class="fa fa-caret-down"></i></button>
+        <!--ce qui apparait quand on passe sur le bouton-->
+        <div class="dropdown-content">
+          <a href="resume.html">RéSUMé</a>
+          <a href="extraits.html">TRAILER ET EXTRAITS</a>
+          <a href="univers.html">UNIVERS</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropbtn">DISTRIBUTION<i class="fa fa-caret-down"></i></button>
+        <div class="dropdown-content">
+          <a href="perso.html">PERSONNAGES</a>
+          <a href="acteurs.html">ACTEURS</a>
+        </div>
+      </div>
+      <a href="critique.html" class="dropdown dropbtn">CRITIQUE</a>
+      <a href="quiz.html" class="dropdown dropbtn">QUIZ</a>
+      <div class="dropdown">
+        <button class="dropbtn">A PROPOS<i class="fa fa-caret-down"></i></button>
+        <div class="dropdown-content">
+          <a href="contact.html">CONTACT</a>
+          <a href="credits.html">CRéDITS</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!------------------- FIN NAVIGATION ------------------->
+
+  <br>
+
+  <!------------------- CONTENU ------------------->
+
+  <section class="container_background">
+    <div class="container_left">
+      <p>
+      <div class="titre">Contact</div><br><br>
+      Téléphone : 06 10 11 12 13 <br><br>
+      Mail : lena.mangeot@utt.fr <br><br>
+      Adresse : Rue Marie Curie, Troyes</p>
+      <br>
+      <a href="https://www.google.fr/maps/place/Universit%C3%A9+de+Technologie+de+Troyes/@48.2691655,4.0642012,17z/data=!3m1!4b1!4m6!3m5!1s0x47ee99a0cb4a3a57:0x42148ce859fa2d02!8m2!3d48.269162!4d4.0667761!16s%2Fm%2F03cp9zt?entry=ttu"
+        target="_blank"><img src="../img/vaisseau_avalon.jpg" alt="Vaisseau Avalon"></a>
+    </div>
+
+
+    <div class="container_right">
+      <form action="http://mm01.thorelnicolas.fr/formulaire/traitement.php" method="post" accept-charset="utf-8">
+
+        <!-- ATTENTION, le contenu de l'attribut name pour vos INPUT doit être le même que le for du LABEL -->
+        <div class="container_formulaire"><label for="nom">Nom *</label>
+          <br>
+          <!-- Créez un champ de texte avec une taille de 40 caractère, un nombre de caractère restreint à 25, un texte pré-inscrit, et requis.  -->
+          <input type="text" id="nom" name="nom" size="40" maxlength="25" required>
+          <br>
+
+          <label for="adresse">Adresse</label>
+          <br>
+          <!-- Créez un champ d'email avec un texte pré-inscrit, et requis.  -->
+          <input type="text" id="adresse" name="adresse">
+          <br>
+          <label for="mail">Mail *</label><label style="width: 47%; float: right;" for="phone">Téléphone</label>
+          <br>
+          <input style="width: 47%; float: left;" type="email" id="mail" name="mail" placeholder="prénom.nom@utt.fr"
+            required>
+
+          <input style="width: 47%; float: right;" type="tel" id="phone" name="phone">
+          <br>
+          <br>
+          <br>
+          <label for="sujet">Sujet</label>
+          <br>
+          <!-- Une taille de 40 caractères, un nombre de caractères restreint à 25 -->
+          <input type="text" id="sujet" name="sujet" size="40" maxlength="25">
+          <br>
+
+          <label for="comment">Message</label>
+          <br>
+          <!-- Créez un champ multi-lignes avec 4 lignes de hauteur, 50 caractères de large, et requis.  -->
+          <textarea class="message" id="comment" name="comment" rows="8" cols="45"></textarea>
+        </div>
+        <br>
+
+        <!-- Créez un bouton d'envoi. -->
+        <input type="submit" class="submit_btn" style="float:right;">
+
+        <!-- Vérifiez bien d'avoir fermé toutes vos balises ! Vous pouvez comparer votre formulaire avec le résultat attendu avec les image fomulaire.JPG !-->
+
+      </form>
+    </div>
+
+  </section>
+
+  <!---------------- FIN CONTENU ---------------->
+
+
+  <!------------------- FOOTER ------------------->
+  <footer>
+    <p><a href="mailto:lena.mangeot@utt.fr">LENA MANGEOT</a> © 2024</p>
+  </footer>
+  <!---------------- FIN FOOTER ---------------->
+
+
+</body>
+
+</html>

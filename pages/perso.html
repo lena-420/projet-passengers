@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Ligne pour le responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Les balises meta pour le site -->
+  <meta name="keywords" content="MM01 Site Film Passengers Léna Mangeot P24">
+  <meta name="description" lang="fr" content="Site Web du film 'Passengers'">
+  <meta name="author" content="Léna MANGEOT">
+  <title>Personnages</title>
+  <!-- Ligne pour lier la feuille de style -->
+  <link rel="stylesheet" href="../style/style.css">
+  <!-- Favicon -->
+  <link rel="icon" href="../img/favicon.jpg">
+  <!-- Background -->
+  <link href='https://fonts.googleapis.com/css?family=Lato:300,400,700' rel='stylesheet' type='text/css'>
+  <!-- Icon menu burger -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    .container_background {
+      margin-top: 3%;
+      margin-bottom: 0%;
+      padding: 4% 8% 4% 8%;
+    }
+
+    a {
+      color: #5872A6;
+    }
+
+    a:hover {
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+
+<body>
+  <!------------------- HEADER (avec titre Passengers qui ramène à l'accueil) ------------------->
+  <header>
+    <section>
+      <div class="container_title"><a href="../index.html">
+          P&nbsp;&thinsp;A&nbsp;&thinsp;S&nbsp;&thinsp;S&nbsp;&thinsp;E&nbsp;&thinsp;N&nbsp;&thinsp;G&nbsp;&thinsp;E&nbsp;&thinsp;R&nbsp;&thinsp;S
+        </a></div>
+      <!--le java script qui permet d'ajouter une nouvelle classe aux éléments en responsive-->
+      <div class="container_icon"><a href="javascript:void(0);" class="icon"
+          onclick="myFunction()">&nbsp;&nbsp;&#9776;</a></div>
+    </section>
+  </header>
+  <!------------------- FIN HEADER ------------------->
+
+
+  <!-- Fonction javascript pour changer les classes en responsive-->
+  <script>
+    /* Toggle between adding and removing the "responsive" class to topnav when the user clicks on the icon */
+    function myFunction() {
+      var x = document.getElementById("myTopnav");
+      if (x.className === "topnav") {
+        x.className += " responsive";
+      } else {
+        x.className = "topnav";
+      }
+    }
+  </script>
+
+
+  <!------------------- NAVIGATION ------------------->
+  <nav>
+    <!--on donne une classe à la div qui contient toute notre nav-->
+    <div class="topnav" id="myTopnav">
+      <!--ce qui s'affiche-->
+      <div class="dropdown">
+        <button class="dropbtn">FILM<i class="fa fa-caret-down"></i></button>
+        <!--ce qui apparait quand on passe sur le bouton-->
+        <div class="dropdown-content">
+          <a href="resume.html">RéSUMé</a>
+          <a href="extraits.html">TRAILER ET EXTRAITS</a>
+          <a href="univers.html">UNIVERS</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropbtn">DISTRIBUTION<i class="fa fa-caret-down"></i></button>
+        <div class="dropdown-content">
+          <a href="perso.html">PERSONNAGES</a>
+          <a href="acteurs.html">ACTEURS</a>
+        </div>
+      </div>
+      <a href="critique.html" class="dropdown dropbtn">CRITIQUE</a>
+      <a href="quiz.html" class="dropdown dropbtn">QUIZ</a>
+      <div class="dropdown">
+        <button class="dropbtn">A PROPOS<i class="fa fa-caret-down"></i></button>
+        <div class="dropdown-content">
+          <a href="contact.html">CONTACT</a>
+          <a href="credits.html">CRéDITS</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!------------------- FIN NAVIGATION ------------------->
+
+  <br>
+
+  <!------------------- CONTENU ------------------->
+  <div class="titre_seul">Personnages principaux</div>
+
+  <section class="container_background personne">
+    <div class="container_left_perso">
+      <div class="flashcard-container">
+        <div class="flashcard">
+          <div class="flashcard-face flashcard-front">
+            <img src="../img/jim.jpg" alt="Jim Preston">
+          </div>
+          <div class="flashcard-face flashcard-back">
+            <p>
+            <div class="titre_gens" id="jim"><strong>Jim Preston</strong></div>
+            Le protagoniste, James Preston dit Jim, est un ingénieur mécanique en route vers la colonie spatiale
+            Homestead II à bord du vaisseau Avalon. Après un dysfonctionnement de son pod d'hibernation, il se réveille
+            90 ans trop tôt et se retrouve seul. En proie à la solitude et au désespoir, il décide de réveiller une
+            autre passagère, Aurora Lane. Jim est déterminé, ingénieux, et doit faire face à des dilemmes moraux et des
+            défis techniques pour tenter de sauver le vaisseau et ses occupants. Il est interprété par <a
+              href="acteurs.html#chris">Chris Pratt</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div><br><br>
+    <div class="container_right_perso">
+      <div class="flashcard-container">
+        <div class="flashcard">
+          <div class="flashcard-face flashcard-front">
+            <img src="../img/aurora.jpg" alt="Aurora Lane">
+          </div>
+          <div class="flashcard-face flashcard-back">
+            <p>
+            <div class="titre_gens" id="aurora"><strong>Aurora Lane</strong></div>
+            C'est est une journaliste et écrivaine en quête d'aventure qui se réveille prématurément de l'hibernation à
+            bord du vaisseau spatial Avalon. Réveillée par Jim Preston, elle est initialement furieuse de découvrir
+            qu'il l'a tirée de son sommeil pour ne pas être seul. Au fil du temps, Aurora développe une relation
+            complexe avec Jim. Elle est intelligente, ambitieuse et courageuse, luttant pour accepter sa situation tout
+            en collaborant avec son partenaire pour résoudre les problèmes techniques du vaisseau et assurer la survie
+            de ses occupants. Elle est interprétée par <a href="acteurs.html#jennifer">Jennifer Lawrence</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="titre_seul">Personnage secondaire</div>
+
+  <section class="container_background personne" style="margin-bottom: 4%;">
+    <div class="flashcard-container" style="margin: auto;">
+      <div class="flashcard">
+        <div class="flashcard-face flashcard-front">
+          <img src="../img/arthur.jpg" alt="Arthur">
+        </div>
+        <div class="flashcard-face flashcard-back">
+          <p>
+          <div class="titre_gens" id="arthur"><strong>Arthur</strong></div>
+          Arthur est un androïde barman à bord du vaisseau spatial Avalon. Conçu pour offrir une compagnie conviviale et
+          un service de bar aux passagers, Arthur devient un confident et un conseiller pour Jim Preston et Aurora Lane.
+          Avec son humour charmant et sa nature serviable, il joue un rôle crucial en offrant soutien et réconfort aux
+          deux personnages principaux alors qu'ils naviguent à travers leur situation difficile. Bien que limité par sa
+          programmation, Arthur ajoute une dimension humaine à la vie à bord du vaisseau. Il est interprété par <a
+            href="acteurs.html#michael">Michael Sheen</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.querySelectorAll('.flashcard').forEach(function (flashcard) {
+      flashcard.addEventListener('click', function () {
+        this.classList.toggle('is-flipped');
+      });
+    });
+  </script>
+
+  <!---------------- FIN CONTENU ---------------->
+
+  <!------------------- FOOTER ------------------->
+  <footer>
+    <p><a href="mailto:lena.mangeot@utt.fr">LENA MANGEOT</a> © 2024</p>
+  </footer>
+  <!---------------- FIN FOOTER ---------------->
+
+</body>
+
+</html>

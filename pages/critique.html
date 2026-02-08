@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Ligne pour le responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Les balises meta pour le site -->
+  <meta name="keywords" content="MM01 Site Film Passengers Léna Mangeot P24">
+  <meta name="description" lang="fr" content="Site Web du film 'Passengers'">
+  <meta name="author" content="Léna MANGEOT">
+  <title>Critique</title>
+  <!-- Ligne pour lier la feuille de style -->
+  <link rel="stylesheet" href="../style/style.css">
+  <!-- Favicon -->
+  <link rel="icon" href="../img/favicon.jpg">
+  <!-- Icon menu burger -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+
+<body>
+  <!------------------- HEADER (avec titre Passengers qui ramène à l'accueil) ------------------->
+  <header>
+    <section>
+      <div class="container_title"><a href="../index.html">
+          P&nbsp;&thinsp;A&nbsp;&thinsp;S&nbsp;&thinsp;S&nbsp;&thinsp;E&nbsp;&thinsp;N&nbsp;&thinsp;G&nbsp;&thinsp;E&nbsp;&thinsp;R&nbsp;&thinsp;S
+        </a></div>
+      <!--le java script qui permet d'ajouter une nouvelle classe aux éléments en responsive-->
+      <div class="container_icon"><a href="javascript:void(0);" class="icon"
+          onclick="myFunction()">&nbsp;&nbsp;&#9776;</a></div>
+    </section>
+  </header>
+  <!------------------- FIN HEADER ------------------->
+
+
+  <!-- Fonction javascript pour changer les classes en responsive-->
+  <script>
+    /* Toggle between adding and removing the "responsive" class to topnav when the user clicks on the icon */
+    function myFunction() {
+      var x = document.getElementById("myTopnav");
+      if (x.className === "topnav") {
+        x.className += " responsive";
+      } else {
+        x.className = "topnav";
+      }
+    }
+  </script>
+
+
+  <!------------------- NAVIGATION ------------------->
+  <nav>
+    <!--on donne une classe à la div qui contient toute notre nav-->
+    <div class="topnav" id="myTopnav">
+      <!--ce qui s'affiche-->
+      <div class="dropdown">
+        <button class="dropbtn">FILM<i class="fa fa-caret-down"></i></button>
+        <!--ce qui apparait quand on passe sur le bouton-->
+        <div class="dropdown-content">
+          <a href="resume.html">RéSUMé</a>
+          <a href="extraits.html">TRAILER ET EXTRAITS</a>
+          <a href="univers.html">UNIVERS</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropbtn">DISTRIBUTION<i class="fa fa-caret-down"></i></button>
+        <div class="dropdown-content">
+          <a href="perso.html">PERSONNAGES</a>
+          <a href="acteurs.html">ACTEURS</a>
+        </div>
+      </div>
+      <a href="critique.html" class="dropdown dropbtn">CRITIQUE</a>
+      <a href="quiz.html" class="dropdown dropbtn">QUIZ</a>
+      <div class="dropdown">
+        <button class="dropbtn">A PROPOS<i class="fa fa-caret-down"></i></button>
+        <div class="dropdown-content">
+          <a href="contact.html">CONTACT</a>
+          <a href="credits.html">CRéDITS</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!------------------- FIN NAVIGATION ------------------->
+
+  <br>
+
+  <!------------------- CONTENU ------------------->
+
+  <section class="container_background">
+    <div class="titre">Avis et critiques</div><br><br><br>
+    <div class="critique">
+      <div class="stars">AAAAG</div><br><br>
+      <p>
+        <u class="source_avis">Allociné</u><br>
+        Quel beau film avec deux acteurs formidables. Je m'attendais à une romance banale mais ce ne fut pas le cas. Les
+        effets spéciaux sont très réussis. La structure du scénario est intéressante, le film se déroule en trois actes
+        bien définis. On tolérera la dernière partie qui fait un peu trop blockbuster et contraste avec le début.
+      </p>
+      <br><br><br>
+      <div class="stars">AAAGG</div><br><br>
+      <p>
+        <u class="source_avis">Le Parisien</u><br>
+        Dans <i>Passengers</i>, on assiste, médusé, à toute la vie d'un couple, isolé de toute autre présence humaine.
+        Et c'est absolument fascinant.
+      </p>
+      <br><br><br>
+      <div class="stars">AAAAG</div><br><br>
+      <p>
+        <u class="source_avis">Positif</u><br>
+        Les décors futuristes et les effets visuels de ce huis clos spatial sont impressionnants, l'alchimie du couple
+        délectable, le récit rondement mené (...).
+      </p>
+    </div>
+  </section>
+  <!---------------- FIN CONTENU ---------------->
+
+
+  <!------------------- FOOTER ------------------->
+  <footer>
+    <p><a href="mailto:lena.mangeot@utt.fr">LENA MANGEOT</a> © 2024</p>
+  </footer>
+  <!---------------- FIN FOOTER ---------------->
+
+
+</body>
+
+</html>
